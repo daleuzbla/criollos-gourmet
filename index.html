@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criollo's Gourmet | Estaciones Gastronómicas en Vivo para Fiestas en Caracas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0F0F0F',
+            charcoal: '#181818',
+            gold: '#D4AF37',
+            goldlight: '#F3D675',
+            ivory: '#F5F5F0',
+            sand: '#A3A39E'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-obsidian text-ivory font-sans antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Navegación -->
+  <header class="fixed w-full z-50 bg-obsidian/90 backdrop-blur-md border-b border-gold/20">
+    <div class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+      <a href="#" class="font-serif text-2xl tracking-wider text-gold font-bold">
+        CRIOLLO'S <span class="text-ivory font-normal text-lg block sm:inline">GOURMET</span>
+      </a>
+      <nav class="hidden md:flex space-x-8 text-sm uppercase tracking-widest text-sand">
+        <a href="#estaciones" class="hover:text-gold transition">Estaciones</a>
+        <a href="#experiencia" class="hover:text-gold transition">La Experiencia</a>
+        <a href="#cotizar" class="hover:text-gold transition">Cotizar Evento</a>
+      </nav>
+      <a href="#cotizar" class="bg-gold hover:bg-goldlight text-obsidian font-semibold text-xs sm:text-sm uppercase tracking-wider px-5 py-2.5 rounded-full transition shadow-lg shadow-gold/10">
+        Cotizar Fiesta
+      </a>
+    </div>
+  </header>
+
+  <!-- Portada / Hero -->
+  <section class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-5 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(212,175,55,0.14),_transparent_65%)]"></div>
+    <div class="relative max-w-4xl mx-auto text-center space-y-6">
+      <span class="inline-block border border-gold/40 text-gold text-xs uppercase tracking-[0.25em] px-4 py-1.5 rounded-full">
+        Catering en Vivo • Caracas desde 2011
+      </span>
+      <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold leading-tight text-ivory">
+        El sabor criollo que <span class="text-gold italic">enciende tu fiesta</span>, preparado en vivo.
+      </h1>
+      <p class="text-sand text-base sm:text-xl max-w-2xl mx-auto leading-relaxed font-light">
+        Elevamos tus celebraciones y eventos corporativos con estaciones gastronómicas calientes al instante: pasapalos dorados, pinchos a la plancha, arepas gourmet, cachapas con queso guayanés y sándwiches de pernil.
+      </p>
+      <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#cotizar" class="bg-gold hover:bg-goldlight text-obsidian font-bold uppercase tracking-wider text-sm px-8 py-4 rounded-full transition shadow-xl shadow-gold/20">
+          Armar mi Cotización
+        </a>
+        <a href="#estaciones" class="border border-gold/50 hover:border-gold text-ivory font-medium uppercase tracking-wider text-sm px-8 py-4 rounded-full transition">
+          Ver Estaciones en Vivo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo de Estaciones -->
+  <section id="estaciones" class="py-20 px-5 border-t border-gold/15 bg-charcoal/40">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+        <p class="text-gold text-xs uppercase tracking-[0.25em]">Menú de Experiencias</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold">Nuestras Estaciones en Vivo</h2>
+        <p class="text-sand text-sm sm:text-base">
+          Combina una o varias estaciones según el estilo y horario de tu celebración. Todo elaborado al momento frente a tus invitados.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Estación 1 -->
+        <div class="bg-charcoal border border-gold/25 hover:border-gold/60 rounded-2xl p-8 transition flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="text-gold text-xs uppercase tracking-widest font-semibold">Estación 01 • Recepción</span>
+              <span class="text-xs bg-gold/10 text-gold px-3 py-1 rounded-full">Pasapalos</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-3 text-ivory">La Barra Dorada</h3>
+            <p class="text-sand text-sm leading-relaxed mb-6">
+              Ideal para recibir a tus invitados y acompañar el brindis con bocados crujientes recién salidos.
+            </p>
+            <ul class="space-y-2.5 text-sm text-ivory/90 border-t border-white/10 pt-5">
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Tequeños artesanales clásicos y especiales</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Empanaditas criollas crujientes</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Mini pastelitos dorados (queso, carne, pollo)</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Nuggets dorados + trío de salsas de la casa</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Estación 2 -->
+        <div class="bg-charcoal border border-gold/25 hover:border-gold/60 rounded-2xl p-8 transition flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="text-gold text-xs uppercase tracking-widest font-semibold">Estación 02 • Plato Fuerte</span>
+              <span class="text-xs bg-gold/10 text-gold px-3 py-1 rounded-full">Plancha & Fuego</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-3 text-ivory">Pinchos & Parrilla Chic</h3>
+            <p class="text-sand text-sm leading-relaxed mb-6">
+              El aroma irresistible de la plancha en vivo para rumbas nocturnas, graduaciones y eventos corporativos.
+            </p>
+            <ul class="space-y-2.5 text-sm text-ivory/90 border-t border-white/10 pt-5">
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Pinchos gourmet a la plancha (pollo, carne o mixtos)</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Sándwiches de pernil horneado jugoso picado al instante</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Mini hamburguesas gourmet al momento</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Choripanes artesanales con chimichurri de la casa</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Estación 3 -->
+        <div class="bg-charcoal border border-gold/25 hover:border-gold/60 rounded-2xl p-8 transition flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="text-gold text-xs uppercase tracking-widest font-semibold">Estación 03 • After-Party</span>
+              <span class="text-xs bg-gold/10 text-gold px-3 py-1 rounded-full">Clásico Criollo</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-3 text-ivory">La Arepera Gourmet</h3>
+            <p class="text-sand text-sm leading-relaxed mb-6">
+              La favorita para el cierre de bodas, hora loca, cumpleaños y desayunos corporativos.
+            </p>
+            <ul class="space-y-2.5 text-sm text-ivory/90 border-t border-white/10 pt-5">
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Arepas y mini arepas asadas y fritas al instante</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Reina pepiada, pelúa y pernil horneado</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Queso guayanés fresco, queso amarillo y dominó</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Guasacaca cremosa y picante artesanal</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Estación 4 -->
+        <div class="bg-charcoal border border-gold/25 hover:border-gold/60 rounded-2xl p-8 transition flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-4">
+              <span class="text-gold text-xs uppercase tracking-widest font-semibold">Estación 04 • Tradición</span>
+              <span class="text-xs bg-gold/10 text-gold px-3 py-1 rounded-full">Maíz Tierno</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-3 text-ivory">El Rincón del Maíz</h3>
+            <p class="text-sand text-sm leading-relaxed mb-6">
+              Cachapas dulces y tiernas elaboradas en plancha frente a tus invitados, humeantes y recién salidas.
+            </p>
+            <ul class="space-y-2.5 text-sm text-ivory/90 border-t border-white/10 pt-5">
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Cachapas de maíz tierno hechas al momento</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Generoso queso guayanés artesanal y mantequilla</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Opción de acompañar con pernil o cochino frito</li>
+              <li class="flex items-center gap-2"><span class="text-gold">✦</span> Presentación impecable lista para degustar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciales -->
+  <section id="experiencia" class="py-20 px-5 border-t border-gold/15">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+      <div class="space-y-3">
+        <div class="text-gold font-serif text-3xl font-bold">100% En Vivo</div>
+        <h4 class="font-semibold text-ivory uppercase tracking-wider text-xs">Cero comida recalentada</h4>
+        <p class="text-sand text-sm leading-relaxed">Llevamos nuestras planchas y equipos para preparar cada plato frente a tus invitados en su punto exacto.</p>
+      </div>
+      <div class="space-y-3">
+        <div class="text-gold font-serif text-3xl font-bold">+15 Años</div>
+        <h4 class="font-semibold text-ivory uppercase tracking-wider text-xs">Trayectoria en Caracas</h4>
+        <p class="text-sand text-sm leading-relaxed">Desde 2011 atendiendo fiestas privadas, bodas y eventos corporativos en Baruta y toda la Gran Caracas.</p>
+      </div>
+      <div class="space-y-3">
+        <div class="text-gold font-serif text-3xl font-bold">Llave en Mano</div>
+        <h4 class="font-semibold text-ivory uppercase tracking-wider text-xs">Montaje y atención impecable</h4>
+        <p class="text-sand text-sm leading-relaxed">Personal uniformado, montaje limpio y logística completa para que tú solo te dediques a disfrutar tu fiesta.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cotizador Rápido WhatsApp -->
+  <section id="cotizar" class="py-20 px-5 border-t border-gold/15 bg-charcoal/60">
+    <div class="max-w-2xl mx-auto bg-charcoal border border-gold/30 rounded-3xl p-8 sm:p-12 shadow-2xl">
+      <div class="text-center mb-8 space-y-2">
+        <span class="text-gold text-xs uppercase tracking-[0.25em]">Presupuesto Directo</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold">Cotiza tu Fiesta</h2>
+        <p class="text-sand text-sm">Selecciona los detalles de tu evento y envíanos tu solicitud directa por WhatsApp.</p>
+      </div>
+
+      <form id="quoteForm" class="space-y-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-sand mb-2">Tipo de Evento</label>
+            <select id="eventType" class="w-full bg-obsidian border border-gold/30 rounded-xl px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold">
+              <option value="Cumpleaños / Fiesta Privada">Cumpleaños / Fiesta Privada</option>
+              <option value="Boda / Celebración Especial">Boda / Celebración Especial</option>
+              <option value="Evento Corporativo">Evento Corporativo</option>
+              <option value="Graduación / Reunión Familiar">Graduación / Reunión Familiar</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs uppercase tracking-wider text-sand mb-2">Cantidad de Invitados</label>
+            <select id="guests" class="w-full bg-obsidian border border-gold/30 rounded-xl px-4 py-3 text-sm text-ivory focus:outline-none focus:border-gold">
+              <option value="20 a 35 personas">20 a 35 personas</option>
+              <option value="35 a 60 personas">35 a 60 personas</option>
+              <option value="60 a 100 personas">60 a 100 personas</option>
+              <option value="Más de 100 personas">Más de 100 personas</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-sand mb-2">Fecha y Zona en Caracas</label>
+          <input type="text" id="eventDate" placeholder="Ej: Sábado 20 de diciembre - Prados del Este" required
+            class="w-full bg-obsidian border border-gold/30 rounded-xl px-4 py-3 text-sm text-ivory placeholder-sand/50 focus:outline-none focus:border-gold" />
+        </div>
+
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-sand mb-2">Estaciones que te interesan</label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+            <label class="flex items-center gap-2.5 bg-obsidian/70 border border-white/10 p-3 rounded-xl cursor-pointer hover:border-gold/40">
+              <input type="checkbox" name="station" value="La Barra Dorada (Tequeños, Empanaditas, Mini Pastelitos)" class="accent-gold" checked>
+              <span>Barra Dorada (Pasapalos)</span>
+            </label>
+            <label class="flex items-center gap-2.5 bg-obsidian/70 border border-white/10 p-3 rounded-xl cursor-pointer hover:border-gold/40">
+              <input type="checkbox" name="station" value="Pinchos & Parrilla (Pinchos, Pernil, Mini Hamburguesas, Choripanes)" class="accent-gold" checked>
+              <span>Pinchos, Pernil & Parrilla</span>
+            </label>
+            <label class="flex items-center gap-2.5 bg-obsidian/70 border border-white/10 p-3 rounded-xl cursor-pointer hover:border-gold/40">
+              <input type="checkbox" name="station" value="La Arepera Gourmet" class="accent-gold">
+              <span>La Arepera Gourmet</span>
+            </label>
+            <label class="flex items-center gap-2.5 bg-obsidian/70 border border-white/10 p-3 rounded-xl cursor-pointer hover:border-gold/40">
+              <input type="checkbox" name="station" value="Cachapas con Queso Guayanés en Vivo" class="accent-gold">
+              <span>Cachapas con Queso Guayanés</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full bg-gold hover:bg-goldlight text-obsidian font-bold uppercase tracking-wider text-sm py-4 rounded-xl transition shadow-lg shadow-gold/20">
+          Solicitar Presupuesto por WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-5 border-t border-gold/15 text-center text-sand text-xs space-y-2">
+    <p class="font-serif text-lg text-gold font-bold">CRIOLLO'S GOURMET</p>
+    <p>Lomas de Prados del Este, Baruta • Caracas, Venezuela</p>
+    <p>Tel / WhatsApp: <a href="https://wa.me/584122453157" class="text-ivory hover:text-gold underline">0412-2453157</a></p>
+    <p class="pt-4 text-sand/60">© 2026 Criollo's Gourmet. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const type = document.getElementById('eventType').value;
+      const guests = document.getElementById('guests').value;
+      const date = document.getElementById('eventDate').value;
+      const stations = Array.from(document.querySelectorAll('input[name="station"]:checked'))
+        .map(el => '• ' + el.value)
+        .join('\n');
+
+      const msg = `¡Hola Criollo's Gourmet! Quisiera cotizar un servicio de catering en vivo:\n\n` +
+        `*Evento:* ${type}\n` +
+        `*Invitados:* ${guests}\n` +
+        `*Fecha y Zona:* ${date}\n` +
+        `*Estaciones de interés:*\n${stations || '• Por definir'}`;
+
+      const url = `https://wa.me/584122453157?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    });
+  </script>
+</body>
+</html>
